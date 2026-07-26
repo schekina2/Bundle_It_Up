@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://d0rwcowqrrgt8"]
+
+[ext_resource type="Script" uid="uid://rgombflu7klk" path="res://scripts/box.gd" id="1_3inec"]
+
+[node name="Box" type="Node2D" unique_id=211575553]
+script = ExtResource("1_3inec")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=16690756]
+offset_left = -28.0
+offset_top = -28.0
+offset_right = 28.0
+offset_bottom = 28.0
+color = Color(0.7882353, 0.65882355, 0.4627451, 1)

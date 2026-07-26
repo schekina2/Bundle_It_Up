@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cjuqjgs80ej3v"]
+
+[ext_resource type="Script" uid="uid://dtejciudu8ogb" path="res://scripts/storage_spot.gd" id="1_ex4eu"]
+
+[node name="StorageSpot" type="Node2D" unique_id=934207699]
+script = ExtResource("1_ex4eu")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1585178733]
+offset_left = -28.0
+offset_top = -28.0
+offset_right = 28.0
+offset_bottom = 28.0
+color = Color(0.65882355, 0.8352941, 0.7294118, 1)

@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://5qct854k6h5n"]
+
+[ext_resource type="Script" uid="uid://b1y5ja7mrptoi" path="res://scripts/Blanket.gd" id="1_jptt4"]
+
+[node name="Blanket" type="Node2D" unique_id=1154457995]
+script = ExtResource("1_jptt4")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=198013088]
+offset_right = 128.0
+offset_bottom = 128.0
+color = Color(0.95686275, 0.7764706, 0.84705883, 1)
