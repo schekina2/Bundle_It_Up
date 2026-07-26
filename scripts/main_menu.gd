@@ -19,4 +19,5 @@ func _on_mute_pressed():
 		$MuteButton.text = "🔊 Son activé"
 
 func _on_how_to_play_pressed():
-	print("Panneau Comment jouer - à créer")
+	var panel = preload("res://scenes/HowToPlayPanel.tscn").instantiate()
+	add_child(panel)

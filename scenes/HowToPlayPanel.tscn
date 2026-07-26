@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://dmetcpltbd4fy"]
+
+[ext_resource type="Script" uid="uid://elo3a7hqnkhx" path="res://scenes/HowToPlayPanel.gd" id="1_awlhv"]
+
+[node name="HowToPlayPanel" type="Control" unique_id=1739178136]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_awlhv")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=854928881]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1112.0
+offset_bottom = 608.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.7058824)
+
+[node name="Panel" type="ColorRect" parent="." unique_id=1576097698]
+layout_mode = 0
+offset_left = 440.0
+offset_top = 100.0
+offset_right = 840.0
+offset_bottom = 600.0
+color = Color(1, 0.972549, 0.9411765, 1)
+
+[node name="Title" type="Label" parent="Panel" unique_id=1784365666]
+layout_mode = 0
+offset_left = 30.0
+offset_top = 20.0
+offset_right = 151.0
+offset_bottom = 43.0
+theme_override_colors/font_color = Color(0.2901961, 0.2901961, 0.2901961, 1)
+theme_override_font_sizes/font_size = 28
+text = "Comment jouer"
+
+[node name="Rules" type="Label" parent="Panel" unique_id=500363997]
+layout_mode = 0
+offset_left = 30.0
+offset_top = 80.0
+offset_right = 370.0
+offset_bottom = 430.0
+theme_override_colors/font_color = Color(0.2901961, 0.2901961, 0.2901961, 1)
+theme_override_font_sizes/font_size = 16
+text = "🔵 Toi : déplace-toi avec les flèches du clavier
+
+🟤 Boîte : pousse-la en marchant contre elle
+
+🟢 Case verte : dépose chaque boîte dessus pour ranger le niveau
+
+🛏️ Bouton \"Tout ranger\" : si tu es bloqué, recommence le niveau à zéro
+
+Range toutes les boîtes pour gagner !"
+autowrap_mode = 2
+
+[node name="CloseButton" type="Button" parent="Panel" unique_id=2116489480]
+layout_mode = 0
+offset_left = 150.0
+offset_top = 440.0
+offset_right = 250.0
+offset_bottom = 480.0
+text = "Fermer"

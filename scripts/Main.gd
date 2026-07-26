@@ -37,25 +37,29 @@ func _on_reset_pressed():
 func create_hud():
 	win_label = Label.new()
 	win_label.text = "Niveau rangé ! ✨"
-	win_label.add_theme_font_size_override("font_size", 32)
-	win_label.position = Vector2(300, 30)
+	win_label.add_theme_font_size_override("font_size", 36)
+	win_label.add_theme_color_override("font_color", Color("#4A4A4A"))
+	win_label.add_theme_color_override("font_outline_color", Color("#FFFFFF"))
+	win_label.add_theme_constant_override("outline_size", 6)
+	win_label.position = Vector2(280, 30)
 	win_label.visible = false
 	add_child(win_label)
 
 	level_label = Label.new()
-	level_label.add_theme_font_size_override("font_size", 20)
+	level_label.add_theme_font_size_override("font_size", 22)
+	level_label.add_theme_color_override("font_color", Color("#4A4A4A"))
 	level_label.position = Vector2(20, 20)
 	add_child(level_label)
 
 	reset_button = Button.new()
 	reset_button.text = "🛏️ Tout ranger"
+	reset_button.add_theme_font_size_override("font_size", 18)
 	reset_button.position = Vector2(20, 60)
-	reset_button.size = Vector2(150, 40)
+	reset_button.size = Vector2(160, 45)
 	reset_button.pressed.connect(_on_reset_pressed)
 	add_child(reset_button)
 
 	win_sound = AudioStreamPlayer.new()
-	win_sound.stream = load("res://assets/sounds/success.mp3")
 	add_child(win_sound)
 	push_sound = AudioStreamPlayer.new()
 	add_child(push_sound)
