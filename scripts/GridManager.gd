@@ -3,13 +3,11 @@ extends Node
 var walls: Array = []
 var boxes: Dictionary = {}
 var storage_spots: Array = []
-var blanket_pos: Vector2i = Vector2i(-999, -999)
 
 func reset():
 	walls.clear()
 	boxes.clear()
 	storage_spots.clear()
-	blanket_pos = Vector2i(-999, -999)
 
 func can_move(target: Vector2i, dir: Vector2i) -> bool:
 	if target in walls:
@@ -36,6 +34,3 @@ func check_win():
 		if not boxes.has(spot):
 			return
 	get_tree().call_group("game", "on_level_won")
-
-func check_blanket_touch(pos: Vector2i) -> bool:
-	return pos == blanket_pos

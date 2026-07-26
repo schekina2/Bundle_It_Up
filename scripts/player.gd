@@ -2,13 +2,14 @@ extends CharacterBody2D
 
 var grid_pos: Vector2i = Vector2i(1, 1)
 var moving: bool = false
+var locked: bool = false
 
 func _ready():
 	add_to_group("game")
 	position = grid_pos * Global.CELL_SIZE
 
 func _unhandled_input(event):
-	if moving:
+	if moving or locked:
 		return
 	var dir = Vector2i.ZERO
 	if event.is_action_pressed("ui_right"):
@@ -28,17 +29,10 @@ func try_move(dir: Vector2i):
 	if GridManager.can_move(target, dir):
 		grid_pos = target
 		moving = true
+		Global.total_moves += 1
 		var tw = create_tween()
 		tw.tween_property(self, "position", Vector2(grid_pos * Global.CELL_SIZE), 0.12)
-		tw.finished.connect(func():
-			moving = false
-			if GridManager.check_blanket_touch(grid_pos):
-				restart_current_level()
-		)
-
-func restart_current_level():
-	get_tree().call_group("game", "on_blanket_touched")
+		tw.finished.connect(func(): moving = false)
 
 func on_level_won():
-	pass
-	
+	locked = true

@@ -25,11 +25,11 @@ var levels = [
 	[
 		"###########",
 		"#.........#",
-		"#B...B...B#",
+		"#....B...B#",
 		"#....B....#",
 		"#.P....B..#",
 		"#.........#",
-		"#S.S.S.S.S#",
+		"#..S.S.S.S#",
 		"#.........#",
 		"###########",
 	],
@@ -38,7 +38,6 @@ var levels = [
 var box_scene = preload("res://scenes/Box.tscn")
 var wall_scene = preload("res://scenes/Wall.tscn")
 var spot_scene = preload("res://scenes/StorageSpot.tscn")
-var blanket_scene = preload("res://scenes/Blanket.tscn")
 var player_scene = preload("res://scenes/Player.tscn")
 
 func load_level(index: int, parent: Node) -> Node:
@@ -68,11 +67,6 @@ func load_level(index: int, parent: Node) -> Node:
 					var s = spot_scene.instantiate()
 					parent.add_child(s)
 					s.setup(pos)
-				"K":
-					var k = blanket_scene.instantiate()
-					parent.add_child(k)
-					k.setup(pos)
-					GridManager.blanket_pos = pos
 				"P":
 					player_node = player_scene.instantiate()
 					parent.add_child(player_node)
