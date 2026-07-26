@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://fqlt1ckojsmk"]
+
+[ext_resource type="Script" uid="uid://bqowyy2jl3axr" path="res://scripts/main_menu.gd" id="1_yqorp"]
+
+[node name="MainMenu" type="Control" unique_id=133559132]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_yqorp")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1999429236]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1112.0
+offset_bottom = 608.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.9372549, 0.9019608, 0.85490197, 1)
+
+[node name="Label" type="Label" parent="." unique_id=1745054602]
+layout_mode = 0
+offset_left = 500.0
+offset_top = 150.0
+offset_right = 788.0
+offset_bottom = 217.0
+theme_override_colors/font_color = Color(0.2901961, 0.2901961, 0.2901961, 1)
+theme_override_font_sizes/font_size = 48
+text = "Bundle It Up"
+
+[node name="PlayButton" type="Button" parent="." unique_id=247549713]
+layout_mode = 0
+offset_left = 550.0
+offset_top = 300.0
+offset_right = 750.0
+offset_bottom = 360.0
+theme_override_font_sizes/font_size = 28
+text = "Jouer"
+
+[node name="MuteButton" type="Button" parent="." unique_id=1485132191]
+layout_mode = 0
+offset_left = 550.0
+offset_top = 380.0
+offset_right = 750.0
+offset_bottom = 430.0
+text = "🔊 Son activé"
+
+[node name="HowToPlayButton" type="Button" parent="." unique_id=974804931]
+layout_mode = 0
+offset_left = 550.0
+offset_top = 450.0
+offset_right = 750.0
+offset_bottom = 500.0
+text = "Comment jouer ?"

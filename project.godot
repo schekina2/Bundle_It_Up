@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="BundleItUp"
-run/main_scene="uid://sxlof6vf4oxu"
+run/main_scene="uid://fqlt1ckojsmk"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
 
