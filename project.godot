@@ -20,6 +20,7 @@ config/icon="res://icon.svg"
 Global="*uid://jfdacxc2u8pm"
 GridManager="*uid://6u08623sx8ko"
 LevelLoader="*uid://bftggxkfo22bl"
+MusicGenerator="*uid://vwejev5p31gu"
 
 [display]
 
