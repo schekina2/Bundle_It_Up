@@ -16,4 +16,4 @@ func covered_positions() -> Array:
 func move_to(new_pos: Vector2i):
 	grid_pos = new_pos
 	var tw = create_tween()
-	tw.tween_property(self, "position", new_pos * Global.CELL_SIZE, 0.12)
+	tw.tween_property(self, "position", Vector2(new_pos * Global.CELL_SIZE), 0.12)

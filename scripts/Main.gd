@@ -1,10 +1,12 @@
 extends Node2D
 
-@onready var level_container = self
+var level_container: Node2D
 var win_label: Label
 
 func _ready():
 	add_to_group("game")
+	level_container = Node2D.new()
+	add_child(level_container)
 	create_win_label()
 	start_level(0)
 
