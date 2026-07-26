@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://cjuqjgs80ej3v"]
 
-[ext_resource type="Script" uid="uid://dtejciudu8ogb" path="res://scripts/storage_spot.gd" id="1_ex4eu"]
+[ext_resource type="Script" uid="uid://dtejciudu8ogb" path="res://scripts/StorageSpot.gd" id="1_lxf20"]
 
 [node name="StorageSpot" type="Node2D" unique_id=934207699]
-script = ExtResource("1_ex4eu")
+script = ExtResource("1_lxf20")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1585178733]
 offset_left = -28.0

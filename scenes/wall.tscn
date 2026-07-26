@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://chxa71vg2sp0h"]
 
-[ext_resource type="Script" uid="uid://cug8n2p0fmh2e" path="res://scripts/wall.gd" id="1_wykyb"]
+[ext_resource type="Script" uid="uid://cug8n2p0fmh2e" path="res://scripts/Wall.gd" id="1_wykyb"]
 
 [sub_resource type="GDScript" id="GDScript_2ktk7"]
 script/source = "extends ColorRect

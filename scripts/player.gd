@@ -29,8 +29,9 @@ func try_move(dir: Vector2i):
 		grid_pos = target
 		moving = true
 		var tw = create_tween()
-		tw.tween_property(self, "position", grid_pos * Global.CELL_SIZE, 0.12)
+		tw.tween_property(self, "position", Vector2(grid_pos * Global.CELL_SIZE), 0.12)
 		tw.finished.connect(func(): moving = false)
 
 func on_level_won():
 	pass
+	

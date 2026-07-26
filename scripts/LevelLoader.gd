@@ -31,7 +31,7 @@ var levels = [
 
 var box_scene = preload("res://scenes/Box.tscn")
 var wall_scene = preload("res://scenes/Wall.tscn")
-var spot_scene = preload("res://scenes/storage_spot.tscn")
+var spot_scene = preload("res://scenes/StorageSpot.tscn")
 var blanket_scene = preload("res://scenes/Blanket.tscn")
 var player_scene = preload("res://scenes/Player.tscn")
 
