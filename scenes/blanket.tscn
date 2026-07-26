@@ -6,6 +6,8 @@
 script = ExtResource("1_jptt4")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=198013088]
-offset_right = 128.0
-offset_bottom = 128.0
+offset_left = -32.0
+offset_top = -32.0
+offset_right = 32.0
+offset_bottom = 32.0
 color = Color(0.95686275, 0.7764706, 0.84705883, 1)

@@ -22,7 +22,7 @@ script = ExtResource("1_wykyb")
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1242145229]
 offset_left = 12.0
 offset_top = 16.0
-offset_right = 1160.0
-offset_bottom = 648.0
+offset_right = 110.0
+offset_bottom = 103.0
 color = Color(0.2901961, 0.2901961, 0.2901961, 1)
 script = SubResource("GDScript_2ktk7")

@@ -4,28 +4,34 @@ var current_level_index = 0
 
 var levels = [
 	[
-		"#######",
-		"#.....#",
-		"#..B..#",
-		"#.P.S.#",
-		"#.....#",
-		"#######",
-	],
-	[
-		"#######",
-		"#.....#",
-		"#.BK..#",
-		"#.P.S.#",
-		"#.....#",
-		"#######",
-	],
-	[
 		"#########",
 		"#.......#",
-		"#.B.BK..#",
-		"#.P..S.S#",
+		"#.B...B.#",
 		"#.......#",
+		"#.P..B..#",
+		"#.S.S.S.#",
 		"#########",
+	],
+	[
+		"##########",
+		"#.P......#",
+		"#.B.B.S.B#",
+		"#........#",
+		"#...S..B.#",
+		"#........#",
+		"#.S.....S#",
+		"##########",
+	],
+	[
+		"###########",
+		"#.........#",
+		"#B...B...B#",
+		"#....B....#",
+		"#.P....B..#",
+		"#.........#",
+		"#S.S.S.S.S#",
+		"#.........#",
+		"###########",
 	],
 ]
 
@@ -66,7 +72,7 @@ func load_level(index: int, parent: Node) -> Node:
 					var k = blanket_scene.instantiate()
 					parent.add_child(k)
 					k.setup(pos)
-					GridManager.blanket = k
+					GridManager.blanket_pos = pos
 				"P":
 					player_node = player_scene.instantiate()
 					parent.add_child(player_node)

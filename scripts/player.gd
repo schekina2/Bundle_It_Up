@@ -30,7 +30,14 @@ func try_move(dir: Vector2i):
 		moving = true
 		var tw = create_tween()
 		tw.tween_property(self, "position", Vector2(grid_pos * Global.CELL_SIZE), 0.12)
-		tw.finished.connect(func(): moving = false)
+		tw.finished.connect(func():
+			moving = false
+			if GridManager.check_blanket_touch(grid_pos):
+				restart_current_level()
+		)
+
+func restart_current_level():
+	get_tree().call_group("game", "on_blanket_touched")
 
 func on_level_won():
 	pass
